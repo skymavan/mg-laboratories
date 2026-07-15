@@ -1,0 +1,22 @@
+import type { MetadataRoute } from "next";
+
+import { siteConfig } from "@/content/site";
+
+export const dynamic = "force-static";
+
+export default function manifest(): MetadataRoute.Manifest {
+  return {
+    name: "MG Laboratories — Pharmaceutical care for mother & child, respiratory & wellness",
+    short_name: siteConfig.name,
+    description:
+      "MG Laboratories develops scientifically formulated pharmaceutical products across mother and child health, respiratory care, and general wellness.",
+    start_url: "/",
+    display: "standalone",
+    background_color: "#f7fbf9",
+    theme_color: "#1f9d6b",
+    icons: [
+      { src: "/icon.png", sizes: "512x512", type: "image/png" },
+      { src: "/apple-icon.png", sizes: "180x180", type: "image/png" },
+    ],
+  };
+}
