@@ -17,6 +17,10 @@ const nextConfig: NextConfig = {
   basePath,
   devIndicators: false,
   images: { unoptimized: true },
+  assetPrefix: basePath ? `${basePath}/` : undefined,
+  turbopack: {
+    root: __dirname,
+  },
   experimental: {
     optimizePackageImports: ["lucide-react"],
   },

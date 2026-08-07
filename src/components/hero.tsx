@@ -7,7 +7,6 @@ import { ArrowRight, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/motion/reveal";
 import { EASE_OUT } from "@/lib/motion";
-import { withBasePath } from "@/lib/base-path";
 
 const HEADLINE_LEAD = "Pharmaceutical care";
 const HEADLINE_EMPHASIS = "built around people";
@@ -44,12 +43,12 @@ export function Hero() {
           <Reveal delay={0.25}>
             <div className="hero-actions">
               <Button asChild className="btn-lg">
-                <Link href={withBasePath("/products/")}>
+                <Link href="/products/">
                   View products <ArrowRight aria-hidden="true" />
                 </Link>
               </Button>
               <Button asChild variant="outline" className="btn-lg">
-                <Link href={withBasePath("/about/")}>About us</Link>
+                <Link href="/about/">About us</Link>
               </Button>
             </div>
           </Reveal>
